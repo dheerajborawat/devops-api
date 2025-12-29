@@ -1,0 +1,4 @@
+fastapi
+uvicorn  #Uvicorn is a fast, lightweight ASGI (Asynchronous Server Gateway Interface) web server for Python
+psutil
+boto3
